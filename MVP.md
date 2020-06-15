@@ -9,8 +9,8 @@ Background and Overview
 2. Google Maps API
 3. Personal calendar with date/time saving functionality (for one day schedule)
 4. Filter events by location, date/time, and category 
-5. Share your personal calendar with another user(s)
-6. Add-to-cart functionality (modal)
+5. Add-to-cart functionality (modal)
+6. Share your personal calendar with another user(s)
 7. Readme
 8. (BONUS) reviews and likes feature
 9. (BONUS) QR Code ticket generator
