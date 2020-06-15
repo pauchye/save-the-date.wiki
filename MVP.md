@@ -6,8 +6,11 @@ Background and Overview
 
 
 Functionality & MVP:
-1. User authorization: sign up & log in;
-2. Dropdown a point on Google map, select a distance range, and able to publish everything in this area;
-3. Select a date & time range, filter all available events;
-4. Search functions for categories such as Restaurants, Shows (Bonus for more categories: Events, Museums, Travels, Entertainments, Shoppings)
-5. 
+1. User authorization: sign up, log in, and demo;
+2. Google Maps API
+3. Personal calendar with date/time saving functionality (for one day schedule)
+4. Filter events by location, date/time, and category 
+5. Share your personal calendar with another user(s)
+6. Add-to-cart functionality (modal)
+7. Readme
+8. (BONUS) reviews and like feature
