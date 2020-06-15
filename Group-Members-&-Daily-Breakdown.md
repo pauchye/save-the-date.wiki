@@ -15,17 +15,17 @@
 | Calendar component (and styling) | Zarif  |
 
 #### Day 3: 
-| Feature        | Team-member(s)          |  |
-| ------------- |:-------------:| -----:|
-| Search Results (functionality/styling) | Zarif      |   |
+| Feature        | Team-member(s)          |  
+| ------------- |:-------------:|
+| Search Results (functionality/styling) | Zarif      |   
 | Search 2/2 | Andy / Danny |
 | Styling for day calendar page | Olga  | 
 
 #### Day 4: 
-| Feature        | Team-member(s)           |  |
-| ------------- |:-------------:| -----:|
-| styling, debugging, etc | all ||
-| bonuses (time-permitting)||
+| Feature        | Team-member(s)           |  
+| ------------- |:-------------:| 
+| styling, debugging, etc | all |
+| bonuses (time-permitting)| all |
 
 #### Day 5:
 Readme
