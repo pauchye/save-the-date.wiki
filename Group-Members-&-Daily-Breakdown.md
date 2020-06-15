@@ -27,3 +27,6 @@
 | styling, debugging, etc | all ||
 | bonuses (time-permitting)||
 
+#### Day 5:
+Readme
+
