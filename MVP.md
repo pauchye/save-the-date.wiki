@@ -35,6 +35,5 @@ Front End:
   * Search functionality
   * Creating day calendar
 
-![alt text](1.png)
+![alt text](https://files.slack.com/files-pri/T03GU501J-F0156JQUE22/screen_shot_2020-06-14_at_7.52.20_pm.png)
 
-![alt text](2.png)
