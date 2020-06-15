@@ -35,4 +35,6 @@ Front End:
   * Search functionality
   * Creating day calendar
 
-![alt text][1.png]
+![alt text](1.gif)
+
+![alt text](2.gif)
