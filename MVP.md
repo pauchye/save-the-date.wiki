@@ -13,4 +13,5 @@ Functionality & MVP:
 5. Share your personal calendar with another user(s)
 6. Add-to-cart functionality (modal)
 7. Readme
-8. (BONUS) reviews and like feature
+8. (BONUS) reviews and likes feature
+9. (BONUS) QR Code ticket generator
