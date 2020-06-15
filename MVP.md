@@ -5,7 +5,7 @@ A platform app allows a user to make a schedule.
 Background and Overview
 
 
-Functionality & MVP:
+# Functionality & MVP:
 1. User authorization: sign up, log in, and demo;
 2. Google Maps API
 3. Personal calendar with date/time saving functionality (for one day schedule)
@@ -15,3 +15,13 @@ Functionality & MVP:
 7. Readme
 8. (BONUS) reviews and likes feature
 9. (BONUS) QR Code ticket generator
+
+
+# Technologies & Technical Challenges
+
+Save The Date is built with the MERN Stack
+
+
+Back End:
+
+Front End:
