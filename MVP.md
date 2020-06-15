@@ -25,3 +25,7 @@ Save The Date is built with the MERN Stack
 Back End:
 
 Front End:
+
+
+## Challenges:
+  * Google Maps API
