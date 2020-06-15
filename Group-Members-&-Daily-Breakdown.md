@@ -24,8 +24,6 @@
 #### Day 4: 
 | Feature        | Team-member(s)           |  |
 | ------------- |:-------------:| -----:|
-|||
-|||
+| styling, debugging, etc | all ||
+| bonuses (time-permitting)||
 
-
-Dining, Entertainment, 
