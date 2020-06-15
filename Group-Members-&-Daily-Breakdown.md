@@ -1,6 +1,6 @@
 Day 1: 
 
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:|
 |User Auth (demo functionality)| Danny |
 |Google Maps API| Olga |
 |Splash Page| Danny |
