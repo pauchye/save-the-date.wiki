@@ -34,3 +34,5 @@ Front End:
   * Google Maps API:
   * Search functionality
   * Creating day calendar
+
+![alt text][1.png]
