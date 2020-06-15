@@ -1,3 +1,9 @@
+Team Role:
+Team lead: Andrew
+Backend: Zarif
+Frontend: Danny
+Flex: Olga
+
 #### Day 1: 
 | Feature        | Team-member(s)           |  
 | ------------- |:-------------:|
