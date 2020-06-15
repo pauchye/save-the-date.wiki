@@ -1,4 +1,4 @@
-## Day 1: 
+#### Day 1: 
 
 | Feature        | Team-member           |  |
 | ------------- |:-------------:| -----:|
@@ -8,7 +8,7 @@
 |Backend Collections (dining and events)| Andy|
 |Calendar page component (and styling)| Zarif |
 
-## Day 2: 
+#### Day 2: 
 
 | Feature        | Team-member           |  |
 | ------------- |:-------------:| -----:|
