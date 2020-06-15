@@ -23,9 +23,14 @@ Save The Date is built with the MERN Stack
 
 
 Back End:
+  * Mongo DB (database)
+  * Express (web application framework)
+  * Node.JS ()
 
 Front End:
-
+  * React
 
 ## Challenges:
-  * Google Maps API
+  * Google Maps API:
+  * Search functionality
+  * Creating day calendar
